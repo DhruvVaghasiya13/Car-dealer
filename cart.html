@@ -1,0 +1,111 @@
+    <!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <script src="css/unpkg2.css"></script>
+            <script src="css/unpkg.css" defer init></script>
+            <link rel="stylesheet" href="js/main.js">
+            <link rel="stylesheet" href="css/icon.css">
+            <title>Shopping Cart</title>
+        </head>
+        <body class="bg-background text-foreground">
+            <div class="container mx-auto p-4">
+                <h1 class="text-2xl font-bold mb-4">Shopping Cart</h1>
+                <table class="min-w-full border border-zinc-300">
+                    <thead>
+                <tr class="bg-zinc-100">
+                    <th class="border border-zinc-300 p-2">Product</th>
+                    <th class="border border-zinc-300 p-2">Quantity</th>
+                    <th class="border border-zinc-300 p-2">Availability</th>
+                    <th class="border border-zinc-300 p-2">Price</th>
+                    <th class="border border-zinc-300 p-2">Total</th>
+                    <th class="border border-zinc-300 p-2">Remove</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="border border-zinc-300 p-2">Shock Absorber</td>
+                    <td class="border border-zinc-300 p-2">
+                        <input type="number" value="2" class="border border-zinc-300 p-1 w-16" />
+                    </td>
+                    <td class="border border-zinc-300 p-2">
+                        <span class="text-green-500">Available Now</span>
+                    </td>
+                    <td class="border border-zinc-300 p-2">₹ 39.99</td>
+                    <td class="border border-zinc-300 p-2">₹ 79.98</td>
+                    <td class="border border-zinc-300 p-2">
+                        <button class="bg-destructive text-destructive-foreground p-1 rounded">Remove</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="border border-zinc-300 p-2">Wiber Motor</td>
+                    <td class="border border-zinc-300 p-2">
+                        <input type="number" value="2" class="border border-zinc-300 p-1 w-16" />
+                    </td>
+                    <td class="border border-zinc-300 p-2">
+                        <span class="text-green-500">Available Now</span>
+                    </td>
+                    <td class="border border-zinc-300 p-2">₹ 44.99</td>
+                    <td class="border border-zinc-300 p-2">₹ 89.98</td>
+                    <td class="border border-zinc-300 p-2">
+                        <button class="bg-destructive text-destructive-foreground p-1 rounded">Remove</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="border border-zinc-300 p-2">Air Filter</td>
+                    <td class="border border-zinc-300 p-2">
+                        <input type="number" value="2" class="border border-zinc-300 p-1 w-16" />
+                    </td>
+                    <td class="border border-zinc-300 p-2">
+                        <span class="text-green-500">Available Now</span>
+                    </td>
+                    <td class="border border-zinc-300 p-2">₹ 24.99</td>
+                    <td class="border border-zinc-300 p-2">₹ 49.98</td>
+                    <td class="border border-zinc-300 p-2">
+                        <button class="bg-destructive text-destructive-foreground p-1 rounded">Remove</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="my-4">
+            <label for="coupon" class="block">Enter Coupon Code:</label>
+            <input type="text" id="coupon" class="border border-zinc-300 p-2 w-full" />
+            <button class="bg-secondary text-secondary-foreground mt-2 p-2 rounded">Apply Coupon</button>
+        </div>
+        <div class="my-4">
+            <h2 class="text-xl font-bold">Calculate Shipping</h2>
+            <select class="border border-zinc-300 p-2 w-full">
+                <option>United Kingdom (UK)</option>
+                <option>United States (US)</option>
+                <option>Canada</option>
+            </select>
+            <input type="text" placeholder="State / Country" class="border border-zinc-300 p-2 mt-2 w-full" />
+            <input type="text" placeholder="Zip code" class="border border-zinc-300 p-2 mt-2 w-full" />
+            <button class="bg-secondary text-secondary-foreground mt-2 p-2 rounded">Update Total</button>
+        </div>
+        <div class="my-4">
+            <h2 class="text-xl font-bold">Cart Totals</h2>
+            <p>Cart Subtotal: <span class="font-bold">₹ 146.00</span></p>
+            <p>Shipping and Handling: <span class="font-bold">Free Shipping</span></p>
+            <p>Order Total: <span class="font-bold">₹ 146.00</span></p>
+            <button class="bg-primary text-primary-foreground mt-2 p-2 rounded">Proceed to Checkout</button>
+        </div>
+    </div>
+    <script type="text/javascript">document.addEventListener('DOMContentLoaded', () => {
+        const removeButtons = document.querySelectorAll('button.bg-destructive');
+        removeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const row = button.closest('tr');
+                row.remove();
+                updateCartTotal();
+            });
+        });
+        const updateCartTotal = () => {
+            // Logic to update cart total can be implemented here
+            console.log('Cart total updated');
+        };
+    });</script>
+</body>
+</html>
+

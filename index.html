@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carworld</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <script src="css/unpkg2.css"></script>
+    <script src="css/unpkg.css" defer init></script>
+    <link rel="stylesheet" href="js/main.js">
+    <link rel="stylesheet" href="css/icon.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="./img/logo.png" alt="Carworld Logo">
+        </div>
+        <div>
+        <ul id="nav-link">
+            <a href="#" class="nav-link">HOME</a>
+            <a href="./Services.html" class="nav-link">SERVICES</a>
+            <li>
+                <a href="#" class="nav-link">INVENTORY</a>
+                <ul class="downdrop">
+                    <div class="part">
+                    <il><a href="./Inventory Style 01.html">Inventory Style 01</a></il>
+                    <il><a href="#">Inventory Style 02</a></il>
+                    <il><a href="#">Single Inventory</a></il>
+                    </div>
+                </ul>
+            </li>
+            <li>
+                <a href="#" class="nav-link">SHOP</a>
+                <ul class="downdrop">
+                    <div class="part">
+                    <il><a href="./Our Shop.html">Our Shop</a></il>
+                    <il><a href="./Shop Single.html">Shop Single</a></il>
+                    <il><a href="./cart.html">Shoping Cart</a></il>
+                    <il><a href="./CheckOut.html">CheckOut</a></il>
+                    <il><a href="./Account.html">Account</a></il>
+                    </div>
+                </ul>
+            </li>
+            <a href="./Contact.html" class="nav-link">CONTACT</a>
+            <a href="cart.html" class="nav-link">CART</a>
+            <div class="cart">
+                <button><i class="fas fa-shopping-cart"></i></button>
+                <span>3</span>
+            </div>
+        </ul>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Search..." id="search">
+            <a href="#"><img class="Search-img" src="./img/Search.png" alt=""></a>
+        </div>
+    </div>
+    <!-- ************************ auto slider *********************** -->
+    <div class="relative w-full overflow-hidden">
+      <div id="slider" class="flex transition-transform duration-700">
+        <div class="min-w-full">
+          <img src="./img/image-2.jpg" alt="Car Image 1" class="w-full h-auto" />
+          <div class="absolute inset-0 flex flex-col justify-center items-center bg-black bg-opacity-10 text-white p-4">
+            <h2 class="text-2xl font-bold">Find your dream car with carworld!</h2>
+            <p class="mt-2">It is a long established fact that a reader will be distracted by the readable content of a page when looking.</p>
+            <button class="bg-secondary text-secondary-foreground hover:bg-secondary/80 mt-4 p-2 rounded">REQUEST A DEMO</button>
+          </div>
+        </div>
+        <div class="min-w-full">
+          <img src="./img/image-1.jpg" alt="Car Image 2" class="w-full h-auto" />
+          <div class="absolute inset-0 flex flex-col justify-center items-center bg-black bg-opacity-50 text-white p-4">
+            <h2 class="text-2xl font-bold">Find your dream car with carworld!</h2>
+            <p class="mt-2">It is a long established fact that a reader will be distracted by the readable content of a page when looking.</p>
+            <button class="bg-secondary text-secondary-foreground hover:bg-secondary/80 mt-4 p-2 rounded">REQUEST A DEMO</button>
+          </div>
+        </div>
+      </div>
+      <button id="prev" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white p-2 rounded-full shadow">❮</button>
+      <button id="next" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white p-2 rounded-full shadow">❯</button>
+    </div>
+    <script>
+      const slider = document.getElementById('slider');
+      const slides = slider.children;
+      let currentIndex = 0;
+      function showSlide(index) {
+        const totalSlides = slides.length;
+        currentIndex = (index + totalSlides) % totalSlides;
+        slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+      }
+      function nextSlide() {
+        showSlide(currentIndex + 1);
+      }
+      function prevSlide() {
+        showSlide(currentIndex - 1);
+      }
+      document.getElementById('next').addEventListener('click', nextSlide);
+      document.getElementById('prev').addEventListener('click', prevSlide);
+      setInterval(nextSlide, 3000);
+    </script>
+<!-- ********************** POPULAR NEW CARS ******************* -->
+ <section class="main">
+    
+<h1 class="popcar">POPULAR NEW CARS</h1>
+<div class="container p-6">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car1.jpg" alt="BMW F12 6 Convertible" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">BMW F12 6 CONVERTIBLE</h3>
+              <p class="text-xl text-primary">₹ 42,000</p>
+              <p class="text-sm text-muted-foreground">26000 km | Diesel | 2014</p>
+          </div>
+      </div>
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car2.jpg" alt="Audi A8 3.0 TDI S12" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">AUDI A8 3.0 TDI S12</h3>
+              <p class="text-xl text-primary">₹ 35,500</p>
+              <p class="text-sm text-muted-foreground">18000 km | Petrol | 2008</p>
+          </div>
+      </div>
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car3.jpg" alt="Ford Fiesta Hatchback" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">FORD FIESTA HATCHBACK</h3>
+              <p class="text-xl text-primary">₹ 24,000</p>
+              <p class="text-sm text-muted-foreground">32500 km | Diesel | 2005</p>
+          </div>
+      </div>
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car4.jpg" alt="Audi A8 3.0 TDI S12" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">AUDI A8 3.0 TDI S12</h3>
+              <p class="text-xl text-primary">₹ 35,500</p>
+              <p class="text-sm text-muted-foreground">18000 km | Petrol | 2008</p>
+          </div>
+      </div>
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car5.jpg" alt="Caterham 7 Superlight" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">CATERHAM 7 SUPERLIGHT</h3>
+              <p class="text-xl text-primary">₹ 23,750</p>
+              <p class="text-sm text-muted-foreground">32500 km | Diesel | 2010</p>
+          </div>
+      </div>
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car6.jpg" alt="Mercedes Benz C Class" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">MERCEDES BENZ C CLASS</h3>
+              <p class="text-xl text-primary">₹ 15,000</p>
+              <p class="text-sm text-muted-foreground">26000 km | Diesel | 2014</p>
+          </div>
+      </div>
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car7.jpg" alt="Ferrari F12 Novitec" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">FERRARI F12 NOVITEC</h3>
+              <p class="text-xl text-primary">₹ 32,500</p>
+              <p class="text-sm text-muted-foreground">15000 km | Diesel | 2012</p>
+          </div>
+      </div>
+      <div class="card bg-card rounded-lg shadow-lg overflow-hidden">
+          <img src="./img/car8.jpg" alt="BMW F12 6 Convertible" class="w-full h-48 object-contain">
+          <div class="p-4">
+              <h3 class="text-lg font-semibold">BMW F12 6 CONVERTIBLE</h3>
+              <p class="text-xl text-primary">₹ 42,000</p>
+              <p class="text-sm text-muted-foreground">26000 km | Diesel | 2014</p>
+          </div>
+      </div>
+  </div>
+</div>
+<!-- ****************************************************************** -->
+<div class="target">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="flex flex-col items-center">
+      <img aria-hidden="true" alt="car-icon" src="https://openui.fly.dev/openui/24x24.svg?text=🚗" />
+      <span class="text-primary text-2xl font-bold count" data-target="1724">0</span>
+      <span class="text-muted-foreground">Projects Completed</span>
+    </div>
+    <div class="flex flex-col items-center">
+      <img aria-hidden="true" alt="smiley-icon" src="https://openui.fly.dev/openui/24x24.svg?text=😊" />
+      <span class="text-primary text-2xl font-bold count" data-target="3685">0</span>
+      <span class="text-muted-foreground">Satisfied Customers</span>
+    </div>
+    <div class="flex flex-col items-center">
+      <img aria-hidden="true" alt="user-icon" src="https://openui.fly.dev/openui/24x24.svg?text=👤" />
+      <span class="text-primary text-2xl font-bold count" data-target="295">0</span>
+      <span class="text-muted-foreground">Experts Reviews</span>
+    </div>
+    <div class="flex flex-col items-center">
+      <img aria-hidden="true" alt="certificate-icon" src="https://openui.fly.dev/openui/24x24.svg?text=📜" />
+      <span class="text-primary text-2xl font-bold count" data-target="7">0</span>
+      <span class="text-muted-foreground">Certification Hold</span>
+    </div>
+  </div>
+</div>
+<script>
+  const counters = document.querySelectorAll('.count');
+  counters.forEach(counter => {
+    const updateCount = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+
+      const increment = target / 200; // Adjust the speed of the counter
+
+      if (count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(updateCount, 1);
+      } else {
+        counter.innerText = target;
+      }
+    };
+    updateCount();
+  });
+</script>
+<!-- ********************************* SPECIAL OFFERS ************************************ -->
+<div class="bg-background p-6">
+  <h2 class="popcar">SPECIAL OFFERS</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="bg-white rounded-lg shadow-lg p-4">
+      <div class="flex items-center justify-between">
+        <span class="bg-orange-500 text-white px-2 py-1 rounded">1.5</span>
+        <span class="text-zinc-500">16 APR</span>
+      </div>
+      <img src="./img/car9.jpg" alt="BMW F12 6 Series Midsized Convertible" class="w-full h-48 object-cover rounded mt-2" />
+      <h3 class="text-lg font-semibold mt-2">BMW F12 6 SERIES MIDSIZED CONVERTIBLE</h3>
+      <p class="text-xl font-bold mt-1">₹ 65000</p>
+      <div class="flex justify-between mt-2 text-zinc-500">
+        <span>26000 km</span>
+        <span>Diesel</span>
+        <span>2014</span>
+        <span>Automatic</span>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow-lg p-4">
+      <div class="flex items-center justify-between">
+        <span class="bg-orange-500 text-white px-2 py-1 rounded">1.5</span>
+        <span class="text-zinc-500">16 APR</span>
+      </div>
+      <img src="./img/car8.jpg" alt="Volkswagen Touareg Personal Luxury Car" class="w-full h-48 object-cover rounded mt-2" />
+      <h3 class="text-lg font-semibold mt-2">VOLKSWAGEN TOUAREG PERSONAL LUXURY CAR</h3>
+      <p class="text-xl font-bold mt-1">₹ 78900</p>
+      <div class="flex justify-between mt-2 text-zinc-500">
+        <span>41300 km</span>
+        <span>Petrol</span>
+        <span>2010</span>
+        <span>Manual</span>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow-lg p-4">
+      <div class="flex items-center justify-between">
+        <span class="bg-orange-500 text-white px-2 py-1 rounded">1.5</span>
+        <span class="text-zinc-500">16 APR</span>
+      </div>
+      <img src="./img/car4.jpg" alt="Renault Dauphine Compact Car Sedan" class="w-full h-48 object-cover rounded mt-2" />
+      <h3 class="text-lg font-semibold mt-2">RENAULT DAUPHINE COMPACT CAR SEDAN</h3>
+      <p class="text-xl font-bold mt-1">₹ 56000</p>
+      <div class="flex justify-between mt-2 text-zinc-500">
+        <span>15000 km</span>
+        <span>Diesel</span>
+        <span>2015</span>
+        <span>Automatic</span>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ************************************************************************** -->
+<div class="flex flex-col md:flex-row justify-between p-6 bg-card text-card-foreground">
+  <div class="bg-white shadow-lg rounded-lg p-4 flex flex-col justify-between w-full md:w-1/2 mx-2">
+    <h2 class="text-xl font-bold mb-2">Do You Want to Sell a Car?</h2>
+    <p class="text-muted-foreground mb-4">If you want to sell your beautiful car quickly, we will help you. You got a 100% reasonable price for your car.</p>
+    <div class="flex justify-between">
+      <span class="flex items-center">
+        <img aria-hidden="true" alt="buyers-icon" src="https://openui.fly.dev/openui/24x24.svg?text=👥" />
+        <span class="ml-2">Largest Number of Genuine Buyers..</span>
+      </span>
+      <span class="flex items-center">
+        <img aria-hidden="true" alt="speed-icon" src="https://openui.fly.dev/openui/24x24.svg?text=⚡" />
+        <span class="ml-2">Speedy and Easy Car Selling Process.</span>
+      </span>
+    </div>
+  </div>
+  <div class="bg-white shadow-lg rounded-lg p-4 flex flex-col justify-between w-full md:w-1/2 mx-2 mt-4 md:mt-0">
+    <h2 class="text-xl font-bold mb-2">Car Finance & Insurance</h2>
+    <p class="text-muted-foreground mb-4">Explain to you how all this mistaken idea of denouncing pleasure and praising pain was born complete.</p>
+    <div class="flex justify-between">
+      <span class="flex items-center">
+        <img aria-hidden="true" alt="finance-icon" src="https://openui.fly.dev/openui/24x24.svg?text=💰" />
+        <span class="ml-2">Apply Now for Personalised, Finance Quote.</span>
+      </span>
+      <span class="flex items-center">
+        <img aria-hidden="true" alt="insurance-icon" src="https://openui.fly.dev/openui/24x24.svg?text=🛡️" />
+        <span class="ml-2">Save Up to ₹ 140 On Car Insurance.</span>
+      </span>
+    </div>
+  </div>
+</div>
+<!-- **********************************Blog Default ********************************* -->
+ <div id="news">
+    <h2 class="popcar">News</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-4">
+    <div class="bg-card rounded-lg shadow-md overflow-hidden">
+      <img src="./img/Blog Default-1.jpg" alt="Car Image" class="w-full h-40 object-cover" />
+      <div class="p-4">
+        <div class="text-muted text-sm">21 Nov</div>
+        <h3 class="font-semibold">By Jack Stonney</h3>
+        <p class="text-muted-foreground">Distributed throughout the all over country.</p>
+        <p class="text-muted-foreground">Great explorer of the truth, the master builder of human happiness.</p>
+      </div>
+    </div>
+    <div class="bg-card rounded-lg shadow-md overflow-hidden">
+      <img src="./img/Blog Default-2.jpg" alt="Car Image" class="w-full h-40 object-cover" />
+      <div class="p-4">
+        <div class="text-muted text-sm">14 Oct</div>
+        <h3 class="font-semibold">By Joe Venanda</h3>
+        <p class="text-muted-foreground">Get some useful maintenance tips from our experts.</p>
+        <p class="text-muted-foreground">There anyone who loves or pursues sed desires to obtain pain of itself.</p>
+      </div>
+    </div>
+    <div class="bg-card rounded-lg shadow-md overflow-hidden">
+      <img src="./img/Blog Default-3.jpg" alt="Car Image" class="w-full h-40 object-cover" />
+      <div class="p-4">
+        <div class="text-muted text-sm">05 Jun</div>
+        <h3 class="font-semibold">By Lee Philipson</h3>
+        <p class="text-muted-foreground">High quality cars only we selling to our customers.</p>
+        <p class="text-muted-foreground">Which toil and pain can procure him some great pleasure to take a trivial.</p>
+      </div>
+    </div>
+    <div class="bg-card rounded-lg shadow-md overflow-hidden">
+      <img src="./img/Blog Default-4.jpg" alt="Car Image" class="w-full h-40 object-cover" />
+      <div class="p-4">
+        <div class="text-muted text-sm">18 May</div>
+        <h3 class="font-semibold">By Lee Philipson</h3>
+        <p class="text-muted-foreground">Vehicles are distributed throughout the all over country.</p>
+        <p class="text-muted-foreground">Which toil and pain can procure him some great pleasure to take a trivial.</p>
+      </div>
+    </div>
+    <div class="bg-card rounded-lg shadow-md overflow-hidden">
+      <img src="./img/Blog Default-5.jpg" alt="Car Image" class="w-full h-40 object-cover" />
+      <div class="p-4">
+        <div class="text-muted text-sm">07 Apr</div>
+        <h3 class="font-semibold">By Jack Stonney</h3>
+        <p class="text-muted-foreground">Distributed throughout the all over country.</p>
+        <p class="text-muted-foreground">Great explorer of the truth, the master builder of human happiness.</p>
+      </div>
+    </div>
+    <div class="bg-card rounded-lg shadow-md overflow-hidden">
+      <img src="./img/Blog Default-6.jpg" alt="Car Image" class="w-full h-40 object-cover" />
+      <div class="p-4">
+        <div class="text-muted text-sm">24 Mar</div>
+        <h3 class="font-semibold">By Joe Venanda</h3>
+        <p class="text-muted-foreground">Get some useful maintenance tips from our experts.</p>
+        <p class="text-muted-foreground">There anyone who loves or pursues sed desires to obtain pain of itself.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- *******************  WHY CHOOSE US  ****************** -->
+<h1 class="popcar">WHY CHOOSE US</h1>
+<div class="flex flex-wrap justify-center space-x-4">
+    <div class="bg-card p-6 rounded-lg shadow-lg max-w-xs">
+      <div class="flex items-center mb-4">
+        <img aria-hidden="true" alt="auto-loan-icon" src="https://openui.fly.dev/openui/24x24.svg?text=🚗" />
+        <h2 class="text-lg font-semibold ml-2">Auto Loan Facility</h2>
+      </div>
+      <p class="text-muted-foreground">Easy Finance</p>
+      <p class="mt-2">How all this mistaken idea of ut denouncing pleasures and praising ut pain.</p>
+      <ul class="list-disc list-inside mt-2">
+        <li>Professional Finance</li>
+        <li>Affordable EMI</li>
+        <li>Less Interest Rate</li>
+      </ul>
+    </div>
+    <div class="bg-card p-6 rounded-lg shadow-lg max-w-xs">
+      <div class="flex items-center mb-4">
+        <img aria-hidden="true" alt="documentation-icon" src="https://openui.fly.dev/openui/24x24.svg?text=📄" />
+        <h2 class="text-lg font-semibold ml-2">Free Documentation</h2>
+      </div>
+      <p class="text-muted-foreground">No Hidden Charges</p>
+      <p class="mt-2">Denouncing pleasures and praising pains was born work will gives you.</p>
+      <ul class="list-disc list-inside mt-2">
+        <li>Quick Documentation</li>
+        <li>Very Confidential</li>
+        <li>On Time Processing</li>
+      </ul>
+    </div>
+    <div class="bg-card p-6 rounded-lg shadow-lg max-w-xs">
+      <div class="flex items-center mb-4">
+        <img aria-hidden="true" alt="customer-support-icon" src="https://openui.fly.dev/openui/24x24.svg?text=👨‍💼" />
+        <h2 class="text-lg font-semibold ml-2">Customer Support</h2>
+      </div>
+      <p class="text-muted-foreground">24/7 Online Support</p>
+      <p class="mt-2">Idea of denouncing pleasure ut and praising pain born and system and expound.</p>
+      <ul class="list-disc list-inside mt-2">
+        <li>Experienced Team</li>
+        <li>Humble Talk</li>
+        <li>Quick Response</li>
+      </ul>
+    </div>
+  </div>
+  <!-- ******************************* CUSTOMER FEEDBACK *********************************** -->
+  <div class="bg-background p-12">
+    <h2 class="text-2xl font-bold text-center mb-6">CUSTOMER FEEDBACK</h2>
+    <div class="flex flex-col md:flex-row justify-between space-y-4 md:space-y-0">
+      <div class="bg-card p-4 rounded-lg shadow-md flex flex-col items-center">
+        <img class="w-16 h-16 rounded-full mb-4" src="./img/feed-2.jpg" alt="Veranda Joe" />
+        <blockquote class="text-muted-foreground text-center italic mb-2">
+          How this mistaken idea denouncing pleasure and praising pain was born and will give you complete account the system expound great.
+        </blockquote>
+        <p class="font-semibold">Veranda Joe</p>
+        <p class="text-sm text-muted-foreground">California</p>
+        <div class="flex mt-2">
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-zinc-300">★</span>
+        </div>
+      </div>
+      <div class="bg-card p-4 rounded-lg shadow-md flex flex-col items-center">
+        <img class="w-16 h-16 rounded-full mb-4" src="./img/feed-3.jpg" alt="Jimmy Macro" />
+        <blockquote class="text-muted-foreground text-center italic mb-2">
+          There anyone who loves or pursues or desires obtain pain itself, because it pain, but occasionally occur which toil and pain procure.
+        </blockquote>
+        <p class="font-semibold">Jimmy Macro</p>
+        <p class="text-sm text-muted-foreground">Los Angeles</p>
+        <div class="flex mt-2">
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-zinc-300">★</span>
+        </div>
+      </div>
+  
+      <div class="bg-card p-4 rounded-lg shadow-md flex flex-col items-center">
+        <img class="w-16 h-16 rounded-full mb-4" src="./img/feed-1.jpg" alt="James Fernando" />
+        <blockquote class="text-muted-foreground text-center italic mb-2">
+          They have got my project time with the competition with a highly skilled, well organized and experienced team professional mates praising.
+        </blockquote>
+        <p class="font-semibold">James Fernando</p>
+        <p class="text-sm text-muted-foreground">New York City</p>
+        <div class="flex mt-2">
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-yellow-500">★</span>
+          <span class="text-zinc-300">★</span>
+          <span class="text-zinc-300">★</span>
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- ******************************* About Us ******************************** -->
+<div class="AboutUs">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+            <h3 class="font-bold text-lg">About Us</h3>
+            <p class="text-muted-foreground">
+                Must explain to how all this mistaken idea of denouncing pleasure & praising pain was born and system.
+            </p>
+            <p class="text-muted-foreground">
+                There anyone who loves or pursues or desires to obtain pain itself, because it is pain, but occasionally occur in which.
+            </p>
+            <a href="./About Us.html" class="text-primary hover:underline">READ MORE</a>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg">Useful Links</h3>
+            <ul class="list-disc pl-5">
+                <li><a href="./About Us.html" class="text-muted-foreground hover:underline">About Us</a></li>
+                <li><a href="./Select Vehicle Compare.html" class="text-muted-foreground hover:underline">Latest Vehicles</a></li>
+                <li><a href="./Vehicle Comparison.html" class="text-muted-foreground hover:underline">Compare Cars</a></li>
+                <li><a href="./FAQ Component.html" class="text-muted-foreground hover:underline">QUESTIONS & ANSWERS</a></li>
+                <li><a href="./Sell a Car.html" class="text-muted-foreground hover:underline">Sell A Car</a></li>
+                <li><a href="./Services.html" class="text-muted-foreground hover:underline">Testimonials</a></li>
+                <li><a href="./Blog Large Image.html" class="text-muted-foreground hover:underline">Latest News</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg">Contact Details</h3>
+            <p class="text-muted-foreground">Carworld, Newyork 10012, USA</p>
+            <p class="text-muted-foreground">Phone: +91 5679012345</p>
+            <p class="text-muted-foreground">Fax: (91) 326-965-7423</p>
+            <p class="text-muted-foreground">Email: <a href="mailto:dddpry@gmail.com" class="text-primary hover:underline">dddpry@gmail.com</a></p>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg">Special Offers</h3>
+                <p class="text-muted-foreground">Service Specials Includes:</p>
+                <ul class="list-disc pl-5 text-muted-foreground">
+                    <li>Change oil filter</li>
+                    <li>Resurface rotors</li>
+                    <li>Inspect steering linkage</li>
+                    <li>Inspect & rotate tires</li>
+                </ul>
+                <p class="font-bold text-lg mt-4">Only For <span class="text-lg">₹ 599.50</span></p>
+        </div>
+    </div>
+    <div class="mt-8 text-muted-foreground">
+        <h3 class="font-bold text-lg">Working Hours</h3>
+        <p>Monday to Friday: 08:00 am to 9:00 pm</p>
+        <p>Saturday & Sunday: Closed</p>
+    </div>
+</div>
+</body>
+</html>

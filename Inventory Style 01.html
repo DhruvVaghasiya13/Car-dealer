@@ -1,0 +1,185 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="css/unpkg2.css"></script>
+    <script src="css/unpkg.css" defer init></script>
+    <link rel="stylesheet" href="js/main.js">
+    <link rel="stylesheet" href="css/icon.css">
+  </head>
+  <body>
+    <div class="container mx-auto p-4">
+  <div class="flex justify-between mb-4">
+    <div>
+      <label for="sort" class="mr-2">Sort By:</label>
+      <select id="sort" class="border border-zinc-300 rounded p-2">
+        <option>Price: Highest First</option>
+        <option>Price: Lowest First</option>
+        <option>Newest First</option>
+      </select>
+    </div>
+    <div>
+      <input type="text" placeholder="Search" class="border border-zinc-300 rounded p-2" />
+    </div>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div class="border rounded-lg overflow-hidden shadow">
+      <img src="./img/car/car (1).jpeg" alt="BMW F12 6 Convertible" class="w-full h-48 object-cover" />
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">BMW F12 6 Convertible</h3>
+        <p class="text-zinc-600">₹ 42,000</p>
+        <p class="text-zinc-500">26000 km | Diesel | 2014</p>
+      </div>
+    </div>
+    <div class="border rounded-lg overflow-hidden shadow">
+      <img src="./img/car/car (7).jpeg" alt="Audi A8 3.0 TDI S12" class="w-full h-48 object-cover" />
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Audi A8 3.0 TDI S12</h3>
+        <p class="text-zinc-600">₹ 35,500</p>
+        <p class="text-zinc-500">18000 km | Petrol | 2008</p>
+      </div>
+    </div>
+    <div class="border rounded-lg overflow-hidden shadow">
+      <img src="./img/car/car (3).jpeg" alt="Ford Fiesta Hatchback" class="w-full h-48 object-cover" />
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Ford Fiesta Hatchback</h3>
+        <p class="text-zinc-600">₹ 24,000</p>
+        <p class="text-zinc-500">32500 km | Diesel | 2005</p>
+      </div>
+    </div>
+    <div class="border rounded-lg overflow-hidden shadow">
+      <img src="./img/car/car (4).jpeg" alt="Caterham 7 Superlight" class="w-full h-48 object-cover" />
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Caterham 7 Superlight</h3>
+        <p class="text-zinc-600">₹ 23,750</p>
+        <p class="text-zinc-500">32500 km | Diesel | 2010</p>
+      </div>
+    </div>
+    <div class="border rounded-lg overflow-hidden shadow">
+      <img src="./img/car/car (16).jpeg" alt="Mercedes Benz C Class" class="w-full h-48 object-cover" />
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Mercedes Benz C Class</h3>
+        <p class="text-zinc-600">₹ 15,000</p>
+        <p class="text-zinc-500">26000 km | Diesel | 2014</p>
+      </div>
+    </div>
+    <div class="border rounded-lg overflow-hidden shadow">
+      <img src="./img/car/car (8).jpeg" alt="Ferrari F12 Novitec" class="w-full h-48 object-cover" />
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Ferrari F12 Novitec</h3>
+        <p class="text-zinc-600">₹ 32,500</p>
+        <p class="text-zinc-500">15000 km | Diesel | 2002</p>
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-col md:flex-row justify-between mt-8">
+    <div class="w-full md:w-1/2">
+      <h2 class="text-xl font-semibold mb-2">New Cars</h2>
+      <form class="space-y-4">
+        <div>
+          <label class="block">Make:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Any Make</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Model:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Any Model</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Body:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Convertible</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Year:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>2012-2013</option>
+          </select>
+        </div>
+        <div class="flex space-x-4">
+          <div class="w-1/2">
+            <label class="block">Min Price:</label>
+            <input type="text" class="border border-zinc-300 rounded p-2 w-full" placeholder="₹ 3000" />
+          </div>
+          <div class="w-1/2">
+            <label class="block">Max Price:</label>
+            <input type="text" class="border border-zinc-300 rounded p-2 w-full" placeholder="₹ 4000" />
+          </div>
+        </div>
+        <div>
+          <label class="block">Transmission:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Semi Automatic</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Colors:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Titanium Metalic</option>
+          </select>
+        </div>
+        <button class="bg-orange-500 text-white rounded p-2 w-full">FIND A CAR</button>
+        <button type="reset" class="bg-zinc-300 text-black rounded p-2 w-full">Reset all</button>
+      </form>
+    </div>
+    <div class="w-full md:w-1/2 mt-4 md:mt-0">
+      <h2 class="text-xl font-semibold mb-2">Used Cars</h2>
+      <form class="space-y-4">
+        <div>
+          <label class="block">Make:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Any Make</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Model:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Any Model</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Body:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Convertible</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Year:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>2012-2013</option>
+          </select>
+        </div>
+        <div class="flex space-x-4">
+          <div class="w-1/2">
+            <label class="block">Min Price:</label>
+            <input type="text" class="border border-zinc-300 rounded p-2 w-full" placeholder="₹ 3000" />
+          </div>
+          <div class="w-1/2">
+            <label class="block">Max Price:</label>
+            <input type="text" class="border border-zinc-300 rounded p-2 w-full" placeholder="₹ 4000" />
+          </div>
+        </div>
+        <div>
+          <label class="block">Transmission:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Semi Automatic</option>
+          </select>
+        </div>
+        <div>
+          <label class="block">Colors:</label>
+          <select class="border border-zinc-300 rounded p-2 w-full">
+            <option>Titanium Metalic</option>
+          </select>
+        </div>
+        <button class="bg-orange-500 text-white rounded p-2 w-full">FIND A CAR</button>
+        <button type="reset" class="bg-zinc-300 text-black rounded p-2 w-full">Reset all</button>
+      </form>
+    </div>
+  </div>
+</div>
+  </body>
+</html>

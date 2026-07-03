@@ -1,0 +1,46 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="css/unpkg2.css"></script>
+    <script src="css/unpkg.css" defer init></script>
+    <link rel="stylesheet" href="js/main.js">
+    <link rel="stylesheet" href="css/icon.css">
+  </head>
+  <body>
+    <div class="max-w-4xl mx-auto p-6 bg-card text-foreground rounded-lg shadow-md">
+    <h1 class="text-2xl font-bold mb-4">SELL YOUR CAR FOR FREE</h1>
+    <p class="text-muted-foreground mb-6">Interested in selling us your vehicle? Simply enter in the vehicle information below along with your contact information and we will contact you shortly. Fields marked with (*) are required.</p>
+<form>
+    <h2 class="text-lg font-semibold mb-2">Vehicle Information</h2>
+    <div class="grid grid-cols-2 gap-4 mb-4">
+        <input type="text" placeholder="Make *" class="border border-border rounded p-2" required />
+        <input type="text" placeholder="Model *" class="border border-border rounded p-2" required />
+        <input type="text" placeholder="Body *" class="border border-border rounded p-2" required />
+        <input type="text" placeholder="Year *" class="border border-border rounded p-2" required />
+        <input type="text" placeholder="Transmission *" class="border border-border rounded p-2" required />
+        <input type="text" placeholder="Mileage *" class="border border-border rounded p-2" required />
+    </div>
+    
+    <label class="block mb-2">Upload Car Photos</label>
+    <input type="file" class="border border-border rounded p-2 mb-4" />
+    <button type="button" class="bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded p-2">Add More Files</button>
+    
+    <h2 class="text-lg font-semibold mt-6 mb-2">Contact Information</h2>
+    <div class="grid grid-cols-2 gap-4 mb-4">
+        <input type="text" placeholder="Name *" class="border border-border rounded p-2" required />
+        <input type="email" placeholder="Email *" class="border border-border rounded p-2" required />
+        <input type="tel" placeholder="Phone *" class="border border-border rounded p-2" required />
+        <input type="text" placeholder="Address" class="border border-border rounded p-2" />
+        <input type="text" placeholder="City" class="border border-border rounded p-2" />
+        <input type="text" placeholder="Zipcode" class="border border-border rounded p-2" />
+    </div>
+    
+    <label class="block mb-2">Your Message...</label>
+    <textarea class="border border-border rounded p-2 mb-4" rows="4"></textarea>
+    
+    <button type="submit" class="bg-primary text-primary-foreground hover:bg-primary/80 rounded p-2">SUBMIT NOW</button>
+</form>
+</div>
+  </body>
+</html>

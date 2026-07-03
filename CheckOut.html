@@ -1,0 +1,83 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="css/unpkg2.css"></script>
+    <script src="css/unpkg.css" defer init></script>
+    <link rel="stylesheet" href="js/main.js">
+    <link rel="stylesheet" href="css/icon.css">
+  </head>
+  <body>
+    <div class="flex flex-col md:flex-row p-4 bg-white dark:bg-card rounded-lg shadow-md">
+  <div class="w-full md:w-1/2 p-4">
+    <h2 class="text-xl font-semibold mb-4">ORDER SUMMARY</h2>
+    <table class="w-full border-collapse">
+      <thead>
+        <tr class="border-b">
+          <th class="text-left py-2">Product</th>
+          <th class="text-left py-2">Quantity</th>
+          <th class="text-left py-2">Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b">
+          <td class="py-2 flex items-center">
+            <img src="./img/CheckOut-1.jpg" alt="Shock Absorber" class="mr-2" />
+            Shock Absorber
+          </td>
+          <td class="py-2">2</td>
+          <td class="py-2">₹ 39.99</td>
+        </tr>
+        <tr class="border-b">
+          <td class="py-2 flex items-center">
+            <img src="./img/CheckOut-2.jpg" alt="Wiber Motor" class="mr-2" />
+            Wiber Motor
+          </td>
+          <td class="py-2">1</td>
+          <td class="py-2">₹ 89.98</td>
+        </tr>
+        <tr class="border-b">
+          <td class="py-2 flex items-center">
+            <img src="./img/CheckOut-3.jpg" alt="Air Filter" class="mr-2" />
+            Air Filter
+          </td>
+          <td class="py-2">1</td>
+          <td class="py-2">₹ 24.99</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="w-full md:w-1/2 p-4">
+    <h2 class="text-xl font-semibold mb-4">CART TOTALS</h2>
+    <div class="mb-4">
+      <div class="flex justify-between py-2">
+        <span>Cart Subtotal</span>
+        <span>₹ 146.00</span>
+      </div>
+      <div class="flex justify-between py-2">
+        <span>Shipping and Handling</span>
+        <span>Free Shipping</span>
+      </div>
+      <div class="flex justify-between font-bold py-2 border-t border-b">
+        <span>Order Total</span>
+        <span>₹ 146.00</span>
+      </div>
+    </div>
+    <div class="mb-4">
+      <label class="flex items-center">
+        <input type="radio" name="payment" class="mr-2" />
+        Direct Bank Transfer
+      </label>
+      <p class="text-sm text-muted-foreground">Please send a check to Store Name, Store Street, Store Town, Store State / County, Store Postcode.</p>
+    </div>
+    <div class="mb-4">
+      <label class="flex items-center">
+        <input type="radio" name="payment" class="mr-2" />
+        Paypal <a href="#" class="text-primary">What Is Paypal</a>
+      </label>
+    </div>
+    <button class="bg-secondary text-secondary-foreground hover:bg-secondary/80 w-full py-2 rounded-lg">PLACE ORDER</button>
+  </div>
+</div>
+  </body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Feedback</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .card {
+      width: 300px;
+      margin: 15px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 5px;
+    }
+
+    .card .location {
+      font-size: 14px;
+      color: #888;
+    }
+
+    .card .rating {
+      display: flex;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+    .card .rating i {
+      font-size: 20px;
+      color: #ffc107;
+      margin: 0 2px;
+    }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .pagination .dot {
+      width: 10px;
+      height: 10px;
+      background-color: #ccc;
+      border-radius: 50%;
+      margin: 0 5px;
+      cursor: pointer;
+    }
+
+    .pagination .dot.active {
+      background-color: #007bff;
+    }
+
+    .pagination .prev,
+    .pagination .next {
+      font-size: 16px;
+      color: #007bff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align: center; margin-top: 30px; font-size: 30px;">CUSTOMER FEEDBACK</h2>
+  <hr style="width: 200px; margin: 20px auto; border: 2px solid orange;">
+  <div class="container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Customer 1">
+      <h3>Jimmy Macro</h3>
+      <p>There anyone who loves or pursues
+or desires obtain pain itself, because
+it pain, but because occasionally
+occur which toil and pain procure.</p>
+      <div class="location">Los Angeles</div>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500648767791-004cc166d592?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Customer 2">
+      <h3>James Fernando</h3>
+      <p>They have got my project time with
+the competition with a highly skilled,
+well organized and experienced
+team professional mates praising.</p>
+      <div class="location">Newyork City</div>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544005313-940700489c48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Customer 3">
+      <h3>Venanda Joe</h3>
+      <p>How this mistaken idea denouncing
+pleasure and praising pain was born
+and will give you complete account
+the system expound great.</p>
+      <div class="location">California</div>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+    </div>
+  </div>
+  <div class="pagination">
+    <span class="prev">&#10094;</span>
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="next">&#10095;</span>
+  </div>
+  <script>
+    const cards = document.querySelectorAll('.card');
+    const dots = document.querySelectorAll('.dot');
+    const prevBtn = document.querySelector('.prev');
+    const nextBtn = document.querySelector('.next');
+
+    let currentSlide = 0;
+
+    const showSlide = () => {
+      cards.forEach((card, index) => {
+        card.style.display = index === currentSlide ? 'block' : 'none';
+      });
+
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentSlide);
+      });
+    };
+
+    const nextSlide = () => {
+      currentSlide = (currentSlide + 1) % cards.length;
+      showSlide();
+    };
+
+    const prevSlide = () => {
+      currentSlide = (currentSlide - 1 + cards.length) % cards.length;
+      showSlide();
+    };
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        currentSlide = index;
+        showSlide();
+      });
+    });
+
+    prevBtn.addEventListener('click', prevSlide);
+    nextBtn.addEventListener('click', nextSlide);
+
+    showSlide();
+  </script>
+</body>
+</html>

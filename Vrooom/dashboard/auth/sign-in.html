@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Vroom | Responsive Bootstrap 5 Admin Dashboard Template</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="../../assets/images/favicon.ico" />
+
+    <!-- Library / Plugin Css Build -->
+    <link rel="stylesheet" href="../../assets/css/core/libs.min.css" />
+
+    <!-- Vrooom Design System Css -->
+    <link rel="stylesheet" href="../../assets/css/vrooom.min.css?v=1.1.01" />
+
+    <!-- Custom Css -->
+    <link rel="stylesheet" href="../../assets/css/custom.min.css?v=1.1.01" />
+</head>
+<body>
+    <div class="wrapper">
+        <div class="main-auth-page">
+            <a href="../../dashboard/index.html" class="auth-logo">
+                <img src="../../assets/images/logo.png" class="img-fluid">
+            </a>
+            <div class="clip-board">
+                <div class="container">
+                    <div class="row auth-details-card">
+                        <div class="col-lg-12">
+                            <div class="card iq-auth-card mb-0 row">
+                                <img src="../../assets/images/auth/01.webp" alt="background" class="img-fluid w-75 position-absolute" style="top: 8%;">
+                                <div class="card-body col-5 offset-7">
+                                    <div class="auth-form">
+                                        <h2 class="text-center mb-3">Sign In</h2>
+                                        <form id="loginForm">
+                                            <p class="text-center">Sign in to stay connected.</p>
+                                            <div class="row text-start mb-3">
+                                                <div class="col-12 mb-3">
+                                                    <div class="form-floating">
+                                                        <input type="email" class="form-control" id="emailInput" placeholder="Email" required>
+                                                        <label for="emailInput">Email</label>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 mb-3">
+                                                    <div class="form-floating">
+                                                        <input type="password" class="form-control" id="passwordInput" placeholder="Password" required>
+                                                        <label for="passwordInput">Password</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="errorMessage" style="display: none; color: red;">Invalid username or password.</div>
+                                            <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                                <div class="form-group">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="rememberMe">
+                                                        <label class="form-check-label" for="rememberMe">Remember me?</label>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group">
+                                                    <a href="#">Forgot Password?</a>
+                                                </div>
+                                            </div>
+                                            <div class="text-center">
+                                                <button type="submit" class="btn btn-primary">Sign In</button>
+                                            </div>
+                                            <div class="text-center mt-3">
+                                                <p>or sign in with other accounts?</p>
+                                            </div>
+                                            <div class="d-flex justify-content-center">
+                                                <ul class="list-group list-group-horizontal list-group-flush">
+                                                    <li class="list-group-item bg-transparent border-0">
+                                                        <a href="#"><img src="../../assets/images/brands/15.png" class="img-fluid avatar avatar-30 avatar-rounded" alt="img60"></a>
+                                                    </li>
+                                                    <li class="list-group-item bg-transparent border-0">
+                                                        <a href="#"><img src="../../assets/images/brands/08.png" class="img-fluid avatar avatar-30 avatar-rounded" alt="gm"></a>
+                                                    </li>
+                                                    <li class="list-group-item bg-transparent border-0">
+                                                        <a href="#"><img src="../../assets/images/brands/10.png" class="img-fluid avatar avatar-30 avatar-rounded" alt="im"></a>
+                                                    </li>
+                                                    <li class="list-group-item bg-transparent border-0">
+                                                        <a href="#"><img src="../../assets/images/brands/13.png" class="img-fluid avatar avatar-30 avatar-rounded" alt="li"></a>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </form>
+                                        <div class="new-account mt-3 text-center">
+                                            <p>Don't have an account? <a href="../../dashboard/auth/sign-up.html">Click here to sign up</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="responsive-card auth-small">
+            <div class="card">
+                <div class="card-body">
+                    <div class="auth-form">
+                        <h2 class="text-center mb-3">Sign In</h2>
+                        <form id="responsiveLoginForm">
+                            <p class="text-center">Sign in to stay connected.</p>
+                            <div class="row text-start mb-3">
+                                <div class="col-12 mb-3">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="responsiveEmailInput" placeholder="Email" required>
+                                        <label for="responsiveEmailInput">Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <div class="form-floating">
+                                        <input type="password" class="form-control" id="responsivePasswordInput" placeholder="Password" required>
+                                        <label for="responsivePasswordInput">Password</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary">Sign In</button>
+                            </div>
+                            <div class="text-center mt-3">
+                                <p>or sign in with other accounts?</p>
+                            </div>
+                        </form>
+                        <div class="new-account mt-3 text-center">
+                            <p>Don't have an account? <a href="../../dashboard/auth/sign-up.html">Click here to sign up</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Library Bundle Script -->
+    <script src="../../assets/js/core/libs.min.js"></script>
+
+    <!-- External Library Bundle Script -->
+    <script src="../../assets/js/core/external.min.js"></script>
+
+    <!-- App Script -->
+    <script>
+        const validUsername = "admin"; // Predefined username
+        const validPassword = "vrooom123"; // Predefined password
+
+        // Main form submission handler
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent form submission
+
+            const username = document.getElementById('emailInput').value;
+            const password = document.getElementById('passwordInput').value;
+            const errorMessage = document.getElementById('errorMessage');
+
+            if (username === validUsername && password === validPassword) {
+                window.location.href = "index.html"; // Redirect to admin panel
+            } else {
+                errorMessage.style.display = 'block'; // Show error message
+            }
+        });
+
+        // Responsive form submission handler
+        document.getElementById('responsiveLoginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent form submission
+
+            const username = document.getElementById('responsiveEmailInput').value;
+            const password = document.getElementById('responsivePasswordInput').value;
+
+            if (username === validUsername && password === validPassword) {
+                window.location.href = "index.html"; // Redirect to admin panel
+            } else {
+                alert('Invalid username or password.'); // Alert for responsive form
+            }
+        });
+    </script>
+</body>
+</html>
